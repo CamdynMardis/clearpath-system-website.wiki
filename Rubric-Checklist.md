@@ -18,8 +18,8 @@
 - [x] CSS
 - [x] JavaScript
 - [x] jQuery
-- [x] Bootstrap 5
-- [x] Bootstrap Icons
+- [x] Bootstrap 5 — [evidence](https://github.com/CamdynMardis/clearpath-system-website/blob/c0f0a40aee6d3617f6ce6508179103f2f04de46a/css/styles.css#L2)
+- [x] Bootstrap Icons — [evidence](https://github.com/CamdynMardis/clearpath-system-website/blob/c0f0a40aee6d3617f6ce6508179103f2f04de46a/css/styles.css#L3)
 - [x] Normalize.css
 - [x] Google Fonts
 - [x] GitHub Pages deployment
@@ -29,7 +29,7 @@
 ## Documentation
 
 - [x] README
-- [x] User story
+- [x] User story — [evidence](https://github.com/CamdynMardis/clearpath-system-website/blob/c0f0a40aee6d3617f6ce6508179103f2f04de46a/README.md?plain=1#L9)
 - [x] Narrative
 - [x] Simple pass/fail test
 - [x] Project structure

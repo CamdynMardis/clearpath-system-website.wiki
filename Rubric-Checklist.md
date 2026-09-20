@@ -22,7 +22,7 @@
 - [x] Bootstrap Icons
 - [x] Normalize.css
 - [x] Google Fonts
-- [ ] GitHub Pages deployment
+- [x] GitHub Pages deployment
 
 ## Documentation
 

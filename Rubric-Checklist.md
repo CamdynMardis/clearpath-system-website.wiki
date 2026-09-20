@@ -24,6 +24,7 @@
 - [x] Google Fonts
 - [x] GitHub Pages deployment
 - [x] External CSS — [evidence](https://github.com/CamdynMardis/clearpath-system-website/blob/c0f0a40aee6d3617f6ce6508179103f2f04de46a/index.html#L7)
+- [x] External JavaScript — [evidence](https://github.com/CamdynMardis/clearpath-system-website/blob/c0f0a40aee6d3617f6ce6508179103f2f04de46a/index.html#L243)
 
 ## Documentation
 

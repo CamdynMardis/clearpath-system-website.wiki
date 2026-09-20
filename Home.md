@@ -1,6 +1,6 @@
 Welcome to the clearpath-system-website wiki!
 
-#ClearPath project notes
+# ClearPath project notes
 
 ## Brainstorm
 

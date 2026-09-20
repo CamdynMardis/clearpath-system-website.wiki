@@ -42,4 +42,3 @@
 - [ ] Complete HTML validation
 - [ ] Check keyboard navigation
 - [ ] Check mobile layout
-- [ ] Deploy with GitHub Pages
